@@ -1,5 +1,3 @@
-[Home](Home)
-
 System Overview 
 - [System Overview](System-Overview)
 
